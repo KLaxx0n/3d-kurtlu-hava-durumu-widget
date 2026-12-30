@@ -1,0 +1,8 @@
+{"level": 4, "use": "personal", "core": "current temperature, condition, high and low, with one 3D animal", "asked": "a 3D animal with depth, the rest of the design is free", "theme": false, "build": "weather", "ownLook": true,
+"things": ["fox", "umbrella", "scarf", "rain drops", "snow hill", "sun disc"],
+"ideas": [
+{"name": "Clay fox", "body": "a rounded 3D fox, orange, cream and dark brown", "holds": "what the fox wears and the sky behind it show the weather now", "detail": "no fur, no scenery", "own": true, "ground": "#8FD0F5 #F08A3C #FFF3E2 #0F2C44, dark #12304A", "type": "rounded", "rows": "day, icon, low and high", "fit": 5, "calm": false},
+{"name": "Sheep cloud", "body": "a round white sheep whose wool is the cloud", "holds": "wool tone shows cloud cover, drops below show rain", "detail": "no field, no fence", "own": false, "ground": "#CDE8C9 #FFFFFF #2B2B33, dark #16301F", "type": "rounded", "rows": "hour, drop, degrees", "fit": 4, "calm": false},
+{"name": "Penguin gauge", "body": "a penguin beside a tall water column", "holds": "column height shows the temperature", "detail": "no ice scene", "own": false, "ground": "#0F4C5C #FFFFFF #F4B942, dark #0B2F39", "type": "rounded", "rows": "day with range bar", "fit": 3, "calm": false},
+{"name": "White forecast card", "body": "white card with one line of temperature", "holds": "the line shows the coming hours", "detail": "no object", "own": false, "ground": "#FFFFFF #15181D #1673C9, dark #15181D", "type": "default", "rows": "day, icon, degrees", "fit": 4, "calm": true}
+]}

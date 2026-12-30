@@ -1,0 +1,4 @@
+{"harness": "1.1", "name": "Bozkurt Hava", "prompt": "bana bir widget hazırla hava durumu için, bir tane 3d hayvan koy, geri kalan tasarım sende. hayvan kurt olsun, türk bayrağı ekle, kurt olarak gönderdiğim görseldekileri kullan",
+"look": {"level": 4, "style": "Grey wolf", "idea": "Bozkurtun kıyafeti dışarıdaki havayı bir bakışta anlatır", "hero": "3D bozkurt ve yanında sıcaklık", "verdict": "Açık / Yağmurlu / Karlı", "archetype": "picture", "palette": "turkuaz gök, gri kurt, al kırmızı gece, beyaz ay yıldız", "type": "rounded"},
+"hosts": ["api.open-meteo.com", "geocoding-api.open-meteo.com", "raw.githubusercontent.com"], "location": true, "settings": [], "input": true, "connector": null,
+"updates": [{"kind": "clock", "origin": "inferred", "every": 60}, {"kind": "poll", "origin": "inferred", "minutes": 30}]}

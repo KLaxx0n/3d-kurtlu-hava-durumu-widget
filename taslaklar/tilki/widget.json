@@ -1,0 +1,4 @@
+{"harness": "1.1", "name": "Tilki Hava", "prompt": "bana bir widget hazırla hava durumu için, bir tane 3d hayvan koy, geri kalan tasarım sende",
+"look": {"level": 4, "style": "Clay fox", "idea": "Tilkinin kıyafeti dışarıdaki havayı bir bakışta anlatır", "hero": "3D tilki ve yanında sıcaklık", "verdict": "Açık / Yağmurlu / Karlı", "archetype": "picture", "palette": "gökyüzü mavisi, turuncu tilki, lacivert yazı", "type": "rounded"},
+"hosts": ["api.open-meteo.com", "geocoding-api.open-meteo.com"], "location": true, "settings": [], "input": true, "connector": null,
+"updates": [{"kind": "clock", "origin": "inferred", "every": 60}, {"kind": "poll", "origin": "inferred", "minutes": 30}]}
