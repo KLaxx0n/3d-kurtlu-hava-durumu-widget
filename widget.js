@@ -98,8 +98,8 @@ widget = {
       VStack({ align: "leading", spacing: 0, padding: 20, ...FULL }, HStack({ align: "top", ...LEFT }, VStack({ align: "leading", spacing: 2, width: 258 }, HStack({ spacing: 8, ...LEFT }, flag(16), town({ font: 15, lineLimit: 1 }), g(range, 15, { fixedSize: true })), HStack({ spacing: 10, ...LEFT }, big(28), t(word(code), 15, "semibold", { ...LEFT, minScale: 0.87 }))), Spacer({ minLength: 0 }), again),
         Spacer({ minLength: 0 }), HStack({ width: 204 }, strip(4, 15))));
     // Large and up: the hero with a large fox, then hours and days. Extra large adds how it feels.
-    const hero = (s, wide, h) => ZStack({ align: "topLeading", width: wide, height: h, frameAlign: "topLeading" }, put(wide - s - (f === "large" ? 34 : 0), h - s, scene(s, code, day, mood, h)),
-      VStack({ align: "leading", spacing: 4, width: wide - s - (f === "large" ? 40 : 8), height: h, frameAlign: "topLeading" }, HStack({ spacing: 8, ...LEFT }, flag(20), town()), big(48), Spacer({ minLength: 0 }), t(word(code), 17, "semibold", { ...LEFT, minScale: 0.77 }), g(range, 15, { margin: { top: 4 } })));
+    const hero = (s, wide, h) => ZStack({ align: "topLeading", width: wide, height: h, frameAlign: "topLeading" }, put(wide - s - (f !== "extraWide" ? 34 : 0), h - s, scene(s, code, day, mood, h)),
+      VStack({ align: "leading", spacing: 4, width: wide - s - (f !== "extraWide" ? 40 : 8), height: h, frameAlign: "topLeading" }, HStack({ spacing: 8, ...LEFT }, flag(20), town({ font: 15 })), big(long ? 34 : 48), Spacer({ minLength: 0 }), t(word(code), 17, "semibold", { ...LEFT, minScale: 0.77 }), g(range, 15, { margin: { top: 4 } })));
     const low = Math.min(...w.days.map(d => d[2])), high = Math.max(...w.days.map(d => d[1]));
     const list = (k, rowH, wide) => { const bar = wide - 48 - 24 - 40 - 40 - 32, x = v => bar * (v - low) / Math.max(1, high - low), num = { width: 40, frameAlign: "trailing", monospacedDigit: true };
       return List({ id: "days", spacing: 0 }, w.days.filter(d => d[0] >= n.today[0]).slice(0, k).map((d, i) => HStack({ spacing: 8, height: rowH, maxWidth: "infinity" },
@@ -112,7 +112,7 @@ widget = {
       return ZStack(root, HStack({ spacing: 32, padding: 20, ...FULL }, VStack({ spacing: 0, width: c, height: H - 40 }, hero(196, c, 250), Spacer({ minLength: 0 }), cells),
         VStack({ spacing: 12, width: c, height: H - 40 }, HStack({ maxWidth: "infinity", padding: { trailing: 36 } }, strip(6)), list(7, Math.floor((H - 40 - 74) / 7), c))), corner); }
     const xl = f === "extraLarge", top = xl ? 184 : 144, extra = xl ? 38 + 16 : 0, k = xl ? 7 : 3, gap = xl ? 16 : 10;
-    return ZStack(root, VStack({ spacing: 0, padding: 20, ...FULL }, hero(xl ? 168 : 132, W - 40, top), Spacer({ height: gap }), xl ? [cells, Spacer({ height: gap })] : null, strip(6), Spacer({ height: gap }), list(k, Math.floor((H - 40 - top - extra - 62 - 2 * gap) / k), W - 40)), corner);
+    return ZStack(root, VStack({ spacing: 0, padding: 20, ...FULL }, hero(xl ? 146 : 132, W - 40, top), Spacer({ height: gap }), xl ? [cells, Spacer({ height: gap })] : null, strip(6), Spacer({ height: gap }), list(k, Math.floor((H - 40 - top - extra - 62 - 2 * gap) / k), W - 40)), corner);
   },
   extraWide: ctx => widget.render(ctx),
   lockScreen: {
